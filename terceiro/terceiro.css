@@ -1,0 +1,38 @@
+body {
+    background-color:rgb(72, 88, 101)
+}
+h1  {
+    text-align:center;
+    font-family:monospace;
+    color:rgb(255, 255, 255)
+}
+div {
+    background-color:rgb(255, 183, 0);
+    height: auto;
+    width: 300px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: rgb(73, 73, 73) 10px 10px 10px;
+    margin:auto;    
+    text-align: center;
+}
+input {
+    text-align: center;
+}
+p {
+    color:rgb(0, 0, 0);
+    font-family:monospace;
+    font-size: 17px;
+   background-color:aliceblue;
+   border-radius: 5px;
+   box-shadow: rgb(127, 127, 127) 3px 3px 10px
+}
+input {
+    border-radius: 5px;
+    margin: 5px;
+    box-shadow: rgb(127, 127, 127) 3px 3px 10px
+}
+#lim {
+    margin: 10px;
+    font-size: 17px;
+}
